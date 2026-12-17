@@ -40,3 +40,8 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 **Account & key**
 
 **Legal Matter Log Search:** Your key comes from the [Infrai console](https://infrai.cc) (Google/GitHub); one key, one bill, no SDK to install for any of it. Full account & top-up guide: https://docs.infrai.cc.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `npx tsx` and the key. `src/infrai_client.ts` wraps `logs.ingest` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a legal matter audit logs example that is the entire dependency story.
